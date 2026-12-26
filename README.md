@@ -35,7 +35,7 @@
 </td>
 <td align="center" width="300">
 
-### 📱 Android
+### 📱 Android beta
 
 [![Download for Android](https://img.shields.io/badge/DOWNLOAD_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/RIDOX-GAMING/RIDOX/releases/download/v1.1.1/RIDOX.apk)
 
